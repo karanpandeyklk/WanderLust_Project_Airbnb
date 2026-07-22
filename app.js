@@ -7,6 +7,8 @@ const dns = require("dns");
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
 const mongoose=require("mongoose");
 const dbUrl=process.env.ATLASDB_URL;
+// console.log("NODE_ENV =", process.env.NODE_ENV);
+// console.log("ATLASDB_URL =", process.env.ATLASDB_URL);
 // const secret=process.env.SECRET;
 const path=require("path");
 const methodOverride = require("method-override");
@@ -105,6 +107,8 @@ app.use((err,req,res,next)=>{
     res.status(statusCode).render("error.ejs",{message});
     // res.status(statusCode).send(message);
 })
-app.listen(8080,(req,res)=>{
-    console.log("server is listening at 8080");
+const PORT = process.env.PORT || 8080;
+
+app.listen(PORT, () => {
+    console.log(`Server is listening on port ${PORT}`);
 });
