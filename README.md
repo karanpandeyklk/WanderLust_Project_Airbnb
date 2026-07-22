@@ -118,12 +118,6 @@ WanderLust
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/WanderLust.git
-```
-
 ### 2. Navigate to project folder
 
 ```bash
@@ -213,37 +207,21 @@ Stores:
 
 ---
 
-## 📸 Screenshots
-
-(Add screenshots of your project here)
-
-Example:
-
-```
-![Home Page](screenshots/home.png)
-
-![Listing Page](screenshots/listing.png)
-```
-
 ---
-
 ## 🌟 Future Improvements
-
 - Payment gateway integration
 - Google Maps location support
 - Wishlist feature
 - Advanced search filters
 - Booking system
 - User profile dashboard
-
 ---
-
 ## 👨‍💻 Author
 
 **Karan Pandey**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub: https://github.com/karanpandeyklk
+- LinkedIn: https://linkedin.com/in/karanpandey2777
 
 ---
 
